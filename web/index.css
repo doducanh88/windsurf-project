@@ -133,3 +133,45 @@ textarea.materialize-textarea:focus:not([readonly]) + label {
         font-size: 1.5rem;
     }
 }
+
+/* Admin Sidenav Fixed Styles */
+#admin-sidenav {
+    top: 64px; /* Below navbar */
+    width: 250px;
+}
+
+#admin-sidenav .user-view {
+    padding: 24px 24px 16px;
+}
+
+#admin-sidenav li.active > a {
+    background-color: rgba(80, 178, 106, 0.15) !important;
+    border-left: 4px solid #50b26a;
+}
+
+#admin-sidenav li > a {
+    padding: 0 24px;
+    height: 48px;
+    line-height: 48px;
+}
+
+#admin-sidenav li > a > i {
+    margin-right: 16px;
+    line-height: 48px;
+}
+
+/* Admin content offset for sidenav-fixed */
+.admin-content {
+    margin-left: 250px;
+    padding: 10px;
+}
+
+@media only screen and (max-width: 992px) {
+    #admin-sidenav {
+        transform: translateX(-105%);
+    }
+
+    .admin-content {
+        margin-left: 0;
+    }
+}
