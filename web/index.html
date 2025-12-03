@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi" ng-app="myApp">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Hệ thống Quản lý</title>
+
+        <!-- Materialize CSS -->
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet" />
+        <!-- Material Icons -->
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="index.css" />
+    </head>
+    <body>
+        <div ng-controller="MainController">
+            <!-- Navbar -->
+            <nav class="nav-extended" style="background-color: #50b26a">
+                <div class="nav-wrapper container">
+                    <a href="#" class="brand-logo"> <i class="material-icons left">layers</i>MAQR.VN </a>
+                    <a href="#" data-target="mobile-nav" class="sidenav-trigger">
+                        <i class="material-icons">menu</i>
+                    </a>
+                    <ul id="nav-mobile" class="right hide-on-med-and-down">
+                        <li ng-class="{active: isActive('home')}">
+                            <a ui-sref="home" ui-sref-active="active"> <i class="material-icons left hide-on-large-only">home</i>Trang chủ </a>
+                        </li>
+                        <li ng-class="{active: isActive('business')}">
+                            <a ui-sref="business" ui-sref-active="active"> <i class="material-icons left hide-on-large-only">business</i>Doanh nghiệp </a>
+                        </li>
+                        <li ng-class="{active: isActive('agent')}">
+                            <a ui-sref="agent" ui-sref-active="active"> <i class="material-icons left hide-on-large-only">people</i>Đại lý </a>
+                        </li>
+                        <li ng-class="{active: isActive('province')}">
+                            <a ui-sref="province" ui-sref-active="active"> <i class="material-icons left hide-on-large-only">location_on</i>Tỉnh </a>
+                        </li>
+                        <li ng-class="{active: isActive('admin')}">
+                            <a ui-sref="admin" ui-sref-active="active"> <i class="material-icons left hide-on-large-only">admin_panel_settings</i>Admin </a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <!-- Mobile Sidenav -->
+            <ul class="sidenav" id="mobile-nav">
+                <li>
+                    <div class="user-view">
+                        <div class="background" style="background-color: #50b26a"></div>
+                        <span class="white-text name">MAQR.VN</span>
+                        <span class="white-text email">Hệ thống Quản lý</span>
+                    </div>
+                </li>
+                <li>
+                    <a ui-sref="home" class="sidenav-close"> <i class="material-icons">home</i>Trang chủ </a>
+                </li>
+                <li>
+                    <a ui-sref="business" class="sidenav-close"> <i class="material-icons">business</i>Doanh nghiệp </a>
+                </li>
+                <li>
+                    <a ui-sref="agent" class="sidenav-close"> <i class="material-icons">people</i>Đại lý </a>
+                </li>
+                <li>
+                    <a ui-sref="province" class="sidenav-close"> <i class="material-icons">location_on</i>Tỉnh </a>
+                </li>
+                <li><div class="divider"></div></li>
+                <li>
+                    <a ui-sref="admin" class="sidenav-close"> <i class="material-icons">admin_panel_settings</i>Admin </a>
+                </li>
+            </ul>
+
+            <!-- Main Content Area -->
+            <div class="container" style="margin-top: 20px">
+                <div ui-view></div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="page-footer" style="background-color: #50b26a; padding-top: 10px">
+                <div class="footer-copyright">
+                    <div class="container center-align">© 2025 Hệ thống Quản lý MAQR.VN. All rights reserved.</div>
+                </div>
+            </footer>
+        </div>
+
+        <!-- Scripts -->
+        <!-- Materialize JS -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+        <!-- AngularJS -->
+        <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+        <!-- Angular UI Router -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/angular-ui-router/1.0.29/angular-ui-router.min.js"></script>
+        <!-- Moment.js -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.min.js"></script>
+        <!-- App JS -->
+        <script src="index.js"></script>
+    </body>
+</html>
